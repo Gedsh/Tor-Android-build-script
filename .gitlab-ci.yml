@@ -68,9 +68,9 @@
 
     - git clone --single-branch --branch openssl-3.6.5 https://github.com/openssl/openssl.git
 
-    - git clone --single-branch --branch release-2.1.12-stable https://github.com/libevent/libevent.git
+    - git clone --single-branch --branch release-2.1.13-stable https://github.com/libevent/libevent.git
 
-    - git clone --single-branch --branch v1.4.9 https://github.com/facebook/zstd.git
+    - git clone --single-branch --branch v1.6.0 https://github.com/facebook/zstd.git
 
     - git clone --single-branch --branch v5.2.4 https://github.com/tukaani-project/xz.git
 
